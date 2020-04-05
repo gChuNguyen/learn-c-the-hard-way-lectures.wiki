@@ -14,4 +14,7 @@ diff ex3.c ex3_you.c
 * sudo apt install gdb
 
 * gdb ./ex3
-run
+
+* run
+* Get a stack trace > bt
+
