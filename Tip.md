@@ -9,3 +9,5 @@ Running debug the file output
 This is a kind of debug 
 
 lldb ex1_zed
+
+# man 3 printf. Help read more information about that function printf
