@@ -16,5 +16,25 @@ diff ex3.c ex3_you.c
 * gdb ./ex3
 
 * run
-* Get a stack trace > bt
+* Get a stack trace 
+> bt (back trace)
+* Putting break point
+> break main (break main function)
+> list 
+
+CFLAGS="-Wall - g" make ex4
+
+-g gives you debugging symbols.
+
+Now you can run the object file with 
+gdb ./ex4
+break main
+run
+bt (back trace) 
+step
+step
+next
+cont
+
+
 
