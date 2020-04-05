@@ -11,19 +11,3 @@ lldb ex1_zed
 
 ### man 3 printf. Help read more information about that function printf
 
-# ex2. Makefile
-
-> CFLAG is varaible 
-
-``all: ex1 (is command)
-
-clean: 
- 
-ex: 
-when call make all it will create to ex1 filename object
-when call make clear it will rm -f (force) ex1
-
-
-> 
-
-
