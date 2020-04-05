@@ -40,6 +40,8 @@
 	i - insert
 	R - Thay the
 	x - xoa vi tri contro
+        y - operator to copy text using v visual mode and p to paste it
+        u - undo
 
 6- Thoat and save
 
