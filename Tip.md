@@ -15,7 +15,7 @@ lldb ex1_zed
 
 > CFLAG is varaible 
 
-all: ex1 (is command)
+`all: ex1 (is command)'
 
 clean: 
  
