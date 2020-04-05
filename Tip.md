@@ -13,7 +13,7 @@ lldb ex1_zed
 
 # ex2. Makefile
 
-CFLAG is varaible 
+> CFLAG is varaible 
 
 all: ex1 (is command)
 
