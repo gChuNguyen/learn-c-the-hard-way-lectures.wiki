@@ -30,11 +30,24 @@ Now you can run the object file with
 gdb ./ex4
 break main
 run
+
 bt (back trace) 
+
 step
+
 step
+
 next
+
 cont
 
+* gdb --btch --ex run --ex bt --ex q --args ./ex3
+
+## Valgrind is a really great tool (Linux)
+
+* sudo apt install valgrind
+
+
+## splint is debugging
 
 
