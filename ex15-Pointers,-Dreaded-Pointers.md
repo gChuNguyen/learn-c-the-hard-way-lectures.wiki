@@ -2,7 +2,7 @@
 
 int ages = [34, 33, 43, 42];
 
-char *names[] = {"VAN", "CHi", "nguyen"};
+char *names[] = ["VAN", "CHi", "nguyen"];
 
 //Setup array
 int *cur_age = ages;
@@ -19,4 +19,13 @@ for (int = 0; i < count; i++)
 
 Ta co: (cur_age + i) = &cur_age[i]
 
-
+> Tai sao co sự khác nhau giữa các kiểu con trỏ
+char *a
+int *b
+long *c
+char **d
+char 
+Khi nó trỏ đến vùng nhớ nào đó
+a++ it will increase 1 bytes 
+b++ it will increase 4 bytes
+d++ it will increase 8 bytes
