@@ -1,5 +1,14 @@
 ### Pointer
 
+* type *ptr A pointer of type named ptr
+* *ptr The value of whatever ptr is pointed at
+* *(ptr + i). The value of (whatever ptr is pointed at plus i). Type jump depends on the type. char will be 1 int will be 4, 
+* &thing The address of thing
+* type *ptr = &thing A pointer of type named ptr set to the address of thing
+* ptr++ Increment where pre points
+
+***
+
 int ages = [34, 33, 43, 42];
 
 char *names[] = ["VAN", "CHi", "nguyen"];
