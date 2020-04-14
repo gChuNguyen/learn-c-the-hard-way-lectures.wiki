@@ -1,0 +1,1 @@
+You have learned most of the basics of C programming and are ready to start becoming a serious programmer. This is where you go from beginner to expert, both with C and hopef
