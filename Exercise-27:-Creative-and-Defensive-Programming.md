@@ -1,1 +1,5 @@
-You have learned most of the basics of C programming and are ready to start becoming a serious programmer. This is where you go from beginner to expert, both with C and hopef
+You have now learned most of the basics of C programming and are ready to start becoming a serious programmer. This is where you go from beginner to expert, both with C and hopefully with core computer science concepts. I will be teaching you a few of the core data structures and algorithms that very programmer should know, and then a few very interesting ones I've Used in real software for years. 
+
+Before I can do that, I have to teach you some basic skills and ideas that will help you make better software. **Exercises 27** through **31** will teach you advanced concepts, featuring more talking than coding. After that you'll apply what you've learned to make a core library of useful data structures.
+
+The first step in getting better at writing C code (and really any language) is to learn a new mind-set called defensive programming. Defensive programming assumes that you are going to make many mistakes, and then attempts to prevent them at every possible steps. In this exercise, I'm going to teach you how to think about programming defensively.
