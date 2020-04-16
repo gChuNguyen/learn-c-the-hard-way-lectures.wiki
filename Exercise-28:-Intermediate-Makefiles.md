@@ -1,1 +1,3 @@
-safs
+BSD make
+
+pkgsrc
