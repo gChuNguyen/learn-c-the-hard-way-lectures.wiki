@@ -5,6 +5,7 @@ pkgsrc
 
 ***
 ``````
+# These are the usual CFLAGS that you set in all of your project, along with a few others that may be needed to build library. You may need to adjust these for different platforms. 
 CFLAGS=-g -O2 -Wall -Wextra -Isrc -rdynamic -DNDEBUG $(OPTFLAGS)
 LIBS=-ldl $(OPTLIBS)
 PREFIX?=/usr/local
@@ -63,3 +64,8 @@ check:
 	@egrep '[^_.>a-zA-Z0-9](str(n?cpy|n?cat|xfrm|n?dup|str|pbrk|tok|_)\
 		|stpn?cpy|a?sn?printf|byte_)' $(SOURCES) || true
 ``````
+
+## Breakdown
+> Remember that you need to consistently indent the ***Makefile*** with tab characters. Your text editor should know that and do the right thing. If it doesn't use a different text editor.
+### The Header
+This Makefile is designed to build a library reliably on almost any platform using special features of ***GNU make***. We'll be working on this library later, so break down each part in sections, starting with the header.
