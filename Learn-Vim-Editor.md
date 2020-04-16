@@ -37,11 +37,12 @@
 
 5. Chinh sua noi dung
 
-	i - insert
-	R - Thay the
-	x - xoa vi tri contro
-        y - operator to copy text using v visual mode and p to paste it
-        u - undo
+* 	i - insert
+* 	R - Thay the
+* 	x - xoa vi tri contro
+*       y - operator to copy text using v visual mode and p to paste it
+*       u - undo
+*      dd - delete that line 
 
 6- Thoat and save
 
@@ -50,3 +51,9 @@
 	:w! Bat buoc ghi file de
 	:wq - Luu xong thoat
 	:w luu file 
+##  Thao tac nhieu file
+* bn - Lui file
+* vi file 1, file2, file3: Mo nhieu file cung luc
+
+
+ 
