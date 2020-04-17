@@ -42,7 +42,7 @@
 * 	x - xoa vi tri contro
 *       y - operator to copy text using v visual mode and p to paste it
 *       u - undo
-*      dd - delete that line 
+*       dd - delete that line 
 
 6- Thoat and save
 
