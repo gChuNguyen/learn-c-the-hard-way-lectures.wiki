@@ -25,3 +25,11 @@ Static libraries can be built by using the GNU programs **_gcc_** and **_ar_**
 * * .(the dot after ‘L’) represents the current working directory
 * * -l says “link with this library file”
 * * sample is the name of our library. Note that we omitted the “lib” prefix and “.a” extension. The linker attaches these parts back to the name of the library to create a name of a file to look for.
+### Creating a Shared Library
+
+`gcc -shared -fPIC -c *.c -o libsample.so`
+
+`-c` creates the object files with .o extension
+
+`-fPIC` makes the object files position independent. Shared libraries can be loaded i memory at any address, so the object code must not rely on one particular location.  Position Independent Code can be mapped to different memory addresses without needing to be changed.
+`-shared` creates a shared library so more than one application can use it.
